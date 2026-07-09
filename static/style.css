@@ -1,13 +1,42 @@
 body{
-    font-family: Arial;
-    margin:40px;
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:#eef2f7;
 }
 
-h2{
-    color:blue;
+.container{
+    width:65%;
+    margin:30px auto;
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+    text-align:center;
 }
 
-li{
-    margin:8px;
+h1{
+    margin-bottom:10px;
+}
+
+p{
     font-size:18px;
+}
+
+input[type=range]{
+    width:60%;
+    margin:15px 0;
+}
+
+.values{
+    margin-top:20px;
+    font-size:18px;
+    line-height:1.8;
+}
+
+canvas{
+    display:block;
+    width:100% !important;
+    max-width:650px;   /* Graph width */
+    height:320px !important; /* Graph height */
+    margin:20px auto;
 }
