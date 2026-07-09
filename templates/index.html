@@ -1,21 +1,53 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
+
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Time Complexity Visualizer</title>
+
     <link rel="stylesheet" href="../static/style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 </head>
+
 <body>
 
-<h2>Time Complexity Visualizer</h2>
+<div class="container">
 
-<label>Enter n:</label>
-<input type="range" id="n" min="1" max="50" value="10">
+<h1>Time Complexity Visualizer</h1>
 
-<p id="value">n = 10</p>
+<p>Move the slider to observe algorithm growth.</p>
 
-<ul id="result"></ul>
+<input
+type="range"
+id="slider"
+min="1"
+max="50"
+value="10">
+
+<h2 id="nValue">n = 10</h2>
+
+<div class="values">
+
+<p><b>O(1)</b> = <span id="o1"></span></p>
+
+<p><b>O(log n)</b> = <span id="olog"></span></p>
+
+<p><b>O(n)</b> = <span id="on"></span></p>
+
+<p><b>O(n log n)</b> = <span id="onlogn"></span></p>
+
+<p><b>O(n²)</b> = <span id="on2"></span></p>
+
+</div>
+
+<canvas id="chart"></canvas>
+
+</div>
 
 <script src="../static/script.js"></script>
 
 </body>
+
 </html>
